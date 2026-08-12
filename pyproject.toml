@@ -1,0 +1,24 @@
+[project]
+name = "capstone-travel-planner"
+version = "0.1.0"
+description = "Stravl ML destination recommender + LangChain/LangGraph AI itinerary planner"
+readme = "STRAVL_DATASET.md"
+requires-python = ">=3.13"
+dependencies = [
+    "httpx==0.28.1",
+    "langchain==1.3.14",
+    "langchain-community==0.4.2",
+    "langchain-core==1.5.3",
+    "langchain-openai==1.4.2",
+    "langchain-text-splitters==1.1.2",
+    "langgraph==1.2.10",
+    "faiss-cpu>=1.9.0",
+    "numpy>=2.5.2",
+    "pandas>=3.0.5",
+    "scikit-learn>=1.9.0",
+    "fastapi>=0.141.1",
+    "uvicorn[standard]>=0.52.1",
+]
+
+[tool.uv]
+package = false

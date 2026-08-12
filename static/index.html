@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Stravl // Travel AI Terminal</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="crt">
+    <div class="terminal">
+      <div class="terminal-header">
+        <span class="dot red"></span>
+        <span class="dot yellow"></span>
+        <span class="dot green"></span>
+        <span class="title">traveler@stravl:~/itinerary-ai</span>
+        <span class="header-flair">✈️</span>
+      </div>
+      <div class="terminal-body" id="output"></div>
+      <form id="input-form" class="input-line">
+        <span class="prompt">traveler@stravl:~$</span>
+        <input id="cmd-input" autocomplete="off" spellcheck="false" autofocus disabled />
+      </form>
+    </div>
+  </div>
+  <script src="/app.js"></script>
+</body>
+</html>
